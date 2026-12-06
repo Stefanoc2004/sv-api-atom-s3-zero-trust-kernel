@@ -1,0 +1,20 @@
+# Build output
+.pio/
+build/
+*.elf
+*.bin
+*.map
+*.o
+
+# Local secrets / provisioning material
+include/secrets_encrypted.h
+secrets_encrypted.h
+secrets/
+.env
+.env.*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
