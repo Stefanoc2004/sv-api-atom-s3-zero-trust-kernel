@@ -105,6 +105,8 @@ The application layer includes benchmarks and demonstrations for protected opera
 
 A representative processing pipeline is:
 
+A representative processing pipeline is:
+
 ```mermaid
 flowchart TD
     A["AVG_N<br/>Average recent temperature samples"]
@@ -116,33 +118,6 @@ flowchart TD
     B -->|threshold| C
     C -->|boolean result| D
 
-The trace records the operations and the IDs linking their inputs and outputs, rather than only reporting the final LED/fan state.
-
-## Hardware target and execution
-
-The target board is the **M5Stack ATOM S3 (ESP32-S3)**. The GPS-oriented firmware path is designed for the **M5Stack Atomic GPS Base v2.0**, based on the ATGM336H GNSS module.
-
-When `GPS_HARDWARE` is enabled, the firmware uses M5Unified and TinyGPSPlus and initializes UART1 on GPIO 5 (RX) and GPIO 6 (TX) at 115200 baud. GPS and Wi-Fi/NTRIP support remain optional build-time features.
-
-The project owner reports that the firmware has been executed on an ATOM S3. This repository cleanup does not independently reproduce that hardware run, and it does not claim that every optional subsystem has been separately validated. Exact board package, build flags and dependency versions still need to be recorded for a reproducible build.
-
-## Repository layout
-
-```text
-SV-API/
-├── README.md
-├── include/
-│   ├── sv_api.h
-│   └── secrets_encrypted.h.example
-├── src/
-│   └── sv_firmware.cpp
-├── docs/
-│   ├── architecture.md
-│   ├── cryptography.md
-│   └── limitations.md
-└── assets/
-    ├── architecture.svg
-    └── crypto-flow.svg
 ```
 
 ## Build notes
