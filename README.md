@@ -111,10 +111,10 @@ flowchart TD
     B["CONST<br/>Create threshold"]
     C["GT<br/>Compare average with threshold"]
     D["WRITE<br/>Update fan output on GPIO 12"]
-    A --> B --> C --> D
-    A -. input .-> C
-    B -. input .-> C
-```
+
+    A -->|average| C
+    B -->|threshold| C
+    C -->|boolean result| D
 
 The trace records the operations and the IDs linking their inputs and outputs, rather than only reporting the final LED/fan state.
 
