@@ -3,7 +3,7 @@
 **Cryptographic runtime attestation prototype for the M5Stack ATOM S3 (ESP32-S3)**
 
 [![Platform](https://img.shields.io/badge/platform-ESP32-blue)](https://www.espressif.com/)
-[![Language](https://img.shields.io/badge/language-C%2B%2B-orange)](https://isocpp.org/)
+[![Language](https://img.shields.io/badge/language-C-orange)](https://isocpp.org/)
 [![Cryptography](https://img.shields.io/badge/crypto-AES--128--GCM%20%7C%20HMAC--SHA256-green)](https://www.nist.gov/)
 
 SV-API is an academic embedded-systems prototype that protects application values and records selected runtime operations in a cryptographically linked execution trace. The objective is to produce evidence that can be inspected after execution for integrity, data-flow consistency and temporal plausibility.
