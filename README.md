@@ -14,7 +14,7 @@ SV-API is an academic embedded-systems prototype that protects application value
 
 - **Firmware API:** `include/sv_api.h`
 - **Implementation and demos:** `src/sv_firmware.cpp`
-- **Thesis:** *Certificazione crittografica dell’esecuzione di sistemi embedded: Kernel Zero-Trust per la validazione logica-temporale* — Stefano Cavoli
+- **Thesis:** *Certificazione crittografica dell’esecuzione di sistemi embedded: Kernel Zero-Trust per la validazione logica-temporale* 
 
 ## At a glance
 
