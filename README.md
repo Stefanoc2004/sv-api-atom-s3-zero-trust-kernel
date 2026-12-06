@@ -32,15 +32,11 @@ SV-API is an academic embedded-systems prototype that protects application value
 
 ## Architecture
 
-![SV-API architecture](assets/architecture.svg)
-
 The application calls the API through the `sv_kernel` function-pointer table. The implementation seals values, appends operation metadata to the trace and exposes JSON export routines.
 
 The current cleanup separates the public API declarations into a header while keeping implementation and application code in one translation unit. This is deliberate: both sections currently share private static state. A deeper multi-file split should follow a tested interface refactor rather than a mechanical file move.
 
 ## Cryptographic workflow
-
-![SV-API cryptographic workflow](assets/crypto-flow.svg)
 
 ### 1. AES-128-GCM — protected values
 
@@ -172,7 +168,6 @@ No successful compilation is claimed for this documentation/refactoring package 
 8. **Temporal validation:** cooperative coroutine scheduling remains outside the trusted kernel boundary, limiting inter-coroutine timing guarantees.
 9. **Real-time scope:** the design is soft real-time, not suitable for hard real-time safety-critical control.
 
-More detail is available in [`docs/limitations.md`](docs/limitations.md).
 
 ## Roadmap
 
@@ -185,10 +180,4 @@ More detail is available in [`docs/limitations.md`](docs/limitations.md).
 - [ ] Evaluate secure-element or TEE-backed key storage.
 - [ ] Refactor the implementation/application boundary into independent modules after tests are in place.
 
-## Academic context
 
-Developed as an academic project in embedded systems, runtime integrity and cryptographic execution evidence.
-
-## License
-
-No license has been selected. Until a license file is added, the default copyright rules apply.
